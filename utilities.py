@@ -15,7 +15,7 @@ def draw_snake(screen, snake, cell_size=15):
 def get_food(rows, cols, snake):
     free = [(i,j) for i in range(rows) for j in range(cols) if (i,j) not in snake]
     food = random.choice(free)
-    print(food)
+    # print(food)
     return food
 
 def isAlive(new_head, snake, row, col):

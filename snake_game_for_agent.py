@@ -72,30 +72,31 @@ class SnakeEnv:
         return self.food
     
 
+#CODE TO RUN THE GAME WITH ALL RANDOM MOVES (FOR GAME TESTING)
 
-import random
+# import random
 
-env = SnakeEnv()
-env.reset()
-steps = 0
-done = False
-running = True
+# env = SnakeEnv()
+# env.reset()
+# steps = 0
+# done = False
+# running = True
 
-while running and not done:
-    for event in pygame.event.get():
-        if event.type == pygame.QUIT:
-            running = False
+# while running and not done:
+#     for event in pygame.event.get():
+#         if event.type == pygame.QUIT:
+#             running = False
 
-    reward, done = env.step(random.randrange(3))
-    steps += 1    
-    if not done:
-        print(env.get_state())
-    screen.fill((20,20,20))
-    draw_snake(screen, env.get_snake(), cell_size=CELL_SIZE)
-    color_cell(screen, env.get_food_coordinates(), (255,255,255), cell_size=CELL_SIZE)
-    pygame.display.flip()
+#     reward, done = env.step(random.randrange(3))
+#     steps += 1    
+#     if not done:
+#         print(env.get_state())
+#     screen.fill((20,20,20))
+#     draw_snake(screen, env.get_snake(), cell_size=CELL_SIZE)
+#     color_cell(screen, env.get_food_coordinates(), (255,255,255), cell_size=CELL_SIZE)
+#     pygame.display.flip()
 
-    clock.tick(30)
+#     clock.tick(30)
 
-pygame.quit()
-print("Steps:", steps, "Score:", env.score)
+# pygame.quit()
+# print("Steps:", steps, "Score:", env.score)
