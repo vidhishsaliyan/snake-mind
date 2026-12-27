@@ -3,7 +3,7 @@ import random
 
 def color_cell(screen, pos, color, cell_size=15):
     x, y = pos
-    pygame.draw.rect(screen, color, (y*cell_size, x*cell_size, cell_size-1, cell_size-1))
+    pygame.draw.rect(screen, color, (y*cell_size, x*cell_size, cell_size-1, cell_size-1)) 
 
 def draw_snake(screen, snake, cell_size=15):
     head_x, head_y = snake[0]

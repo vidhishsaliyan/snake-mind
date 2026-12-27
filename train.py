@@ -36,7 +36,7 @@ try:
             recent_scores = scores[-50:]
             avg_recent_score = sum(recent_scores)/len(recent_scores)
             avg_recent_loss = sum(recent_losses)/len(recent_losses) if recent_losses else "N/A"
-            print(f'game: {episode}  average_recent_score: {avg_recent_score:.2f}  best: {best}  recent worst: {recent_worst}  epsilon: {agent.epsilon:.2f}  average_recent_loss: {avg_recent_loss:.2f}')
+            print(f'game: {episode}  average_recent_score: {avg_recent_score:.2f}  best: {best}  recent_worst: {recent_worst}  epsilon: {agent.epsilon:.2f}  average_recent_loss: {avg_recent_loss:.2f}')
             recent_losses = []
             recent_worst = math.inf
 
