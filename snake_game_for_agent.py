@@ -98,5 +98,5 @@ class SnakeEnv:
 
 #     clock.tick(30)
 
-# pygame.quit()
+pygame.quit()
 # print("Steps:", steps, "Score:", env.score)
