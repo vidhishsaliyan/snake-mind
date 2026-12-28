@@ -428,6 +428,7 @@ game: 3000  average_recent_score: 30.58  best: 85  recent_worst: 1  epsilon: 0.0
 
 
 training results
+games played: 100  avg_score: 38.8  best_score: 72  worst_score: 10
 games played: 100  avg_score: 38.3  best_score: 71  worst_score: 11
 games played: 100  avg_score: 38.32  best_score: 71  worst_score: 10
 games played: 100  avg_score: 40.33  best_score: 74  worst_score: 9
