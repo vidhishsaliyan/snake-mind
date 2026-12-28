@@ -10,6 +10,7 @@ scores = []
 best = 0
 recent_worst = math.inf
 recent_losses = []
+log_file = open('training_log.txt', 'w')
 
 try:
     for episode in range (1, EPISODES+1):
@@ -31,6 +32,8 @@ try:
         scores.append(game.score)
         best = max(best, game.score)
         recent_worst = min(recent_worst, game.score)
+        line = f"game: {episode}  socre: {game.score}  recent_worst(50 games): {recent_worst}  best: {best}"
+        print(line, file=log_file, flush=True)
 
         if episode%50 == 0:
             recent_scores = scores[-50:]
@@ -42,8 +45,10 @@ try:
 
 except KeyboardInterrupt:
     print(f"Training stopped early during game {episode}")
+    log_file.close()
 
-torch.save(agent.model.state_dict(), "snake_model.pth")
+torch.save(agent.model.state_dict(), "snake_model_v1.pth")
+log_file.close()
 
 
 
