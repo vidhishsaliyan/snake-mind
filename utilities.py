@@ -1,5 +1,8 @@
 import pygame
 import random
+from collections import deque
+
+
 
 def color_cell(screen, pos, color, cell_size=15):
     x, y = pos
@@ -26,4 +29,20 @@ def isAlive(new_head, snake, row, col):
         if new_head == snake[i]:
             return False
     return True
+
+
+def flood_fill(head, body, rows, cols):
+    if head in body or not ((0 <= head[0] < rows) and (0 <= head[1] < cols)):
+        return 0
+    seen = {head}
+    queue = deque([head])
+    while queue:
+        r, c = queue.popleft()
+        for dr, dc in [(-1, 0), (1, 0), (0, -1), (0, 1)]:
+            new_pos = (r+dr, c+dc)
+            if((0 <= new_pos[0] < rows) and (0 <= new_pos[1] < cols)) and new_pos not in body and new_pos not in seen:
+                seen.add(new_pos)
+                queue.append(new_pos)
+    return len(seen)
+
     

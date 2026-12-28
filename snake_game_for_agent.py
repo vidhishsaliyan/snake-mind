@@ -1,4 +1,4 @@
-from utilities import isAlive, get_food, draw_snake, color_cell
+from utilities import isAlive, get_food, draw_snake, color_cell, flood_fill
 import pygame
 
 DISPLAY_X, DISPLAY_Y = 600, 450
@@ -55,7 +55,11 @@ class SnakeEnv:
         for turn in [0,1,-1]:
             dr, dc = CLOCKWISE[(i+turn)%4]
             temp_head = (head[0]+dr, head[1]+dc)
-            danger.append(not isAlive(temp_head, [temp_head]+self.snake[:-1], ROWS, COLS))
+            # danger.append(not isAlive(temp_head, [temp_head]+self.snake[:-1], ROWS, COLS))
+            reachable = flood_fill(temp_head, self.snake[:-1], ROWS, COLS)
+            danger_one_direction = reachable/(ROWS*COLS - len(self.snake) + 1)
+            danger.append(danger_one_direction)
+
 
         heading = [self.direction == d for d in [UP, DOWN, LEFT, RIGHT]]
 

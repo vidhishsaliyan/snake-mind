@@ -1,0 +1,101 @@
+# danger 1 block ahead, lr = 0.0025, epsilon_decay = 0.997, EPISODES = 2000 (v1)
+
+game: 50  average_recent_score: 0.34  best: 2  recent worst: 0  epsilon: 0.86  average_recent_loss: 0.37
+game: 100  average_recent_score: 1.02  best: 3  recent worst: 0  epsilon: 0.74  average_recent_loss: 0.55
+game: 150  average_recent_score: 1.34  best: 3  recent worst: 0  epsilon: 0.64  average_recent_loss: 0.70
+game: 200  average_recent_score: 1.70  best: 5  recent worst: 0  epsilon: 0.55  average_recent_loss: 0.88
+game: 250  average_recent_score: 2.14  best: 5  recent worst: 0  epsilon: 0.47  average_recent_loss: 0.96
+game: 300  average_recent_score: 2.32  best: 6  recent worst: 0  epsilon: 0.41  average_recent_loss: 1.10
+game: 350  average_recent_score: 2.94  best: 9  recent worst: 0  epsilon: 0.35  average_recent_loss: 1.17
+game: 400  average_recent_score: 2.32  best: 9  recent worst: 0  epsilon: 0.30  average_recent_loss: 1.27
+game: 450  average_recent_score: 3.34  best: 9  recent worst: 1  epsilon: 0.26  average_recent_loss: 1.34
+game: 500  average_recent_score: 4.08  best: 19  recent worst: 0  epsilon: 0.22  average_recent_loss: 1.42
+game: 550  average_recent_score: 3.96  best: 19  recent worst: 1  epsilon: 0.19  average_recent_loss: 1.47
+game: 600  average_recent_score: 5.12  best: 19  recent worst: 1  epsilon: 0.16  average_recent_loss: 1.54
+game: 650  average_recent_score: 6.30  best: 19  recent worst: 0  epsilon: 0.14  average_recent_loss: 1.60
+game: 700  average_recent_score: 6.76  best: 19  recent worst: 2  epsilon: 0.12  average_recent_loss: 1.67
+game: 750  average_recent_score: 8.44  best: 30  recent worst: 1  epsilon: 0.11  average_recent_loss: 1.76
+game: 800  average_recent_score: 9.86  best: 30  recent worst: 1  epsilon: 0.09  average_recent_loss: 2.00
+game: 850  average_recent_score: 11.76  best: 36  recent worst: 1  epsilon: 0.08  average_recent_loss: 2.14
+game: 900  average_recent_score: 11.08  best: 41  recent worst: 1  epsilon: 0.07  average_recent_loss: 2.20
+game: 950  average_recent_score: 12.88  best: 41  recent worst: 0  epsilon: 0.06  average_recent_loss: 2.25
+game: 1000  average_recent_score: 15.32  best: 54  recent worst: 1  epsilon: 0.05  average_recent_loss: 2.27
+game: 1050  average_recent_score: 16.60  best: 54  recent worst: 1  epsilon: 0.04  average_recent_loss: 2.27
+game: 1100  average_recent_score: 18.46  best: 54  recent worst: 2  epsilon: 0.04  average_recent_loss: 2.26
+game: 1150  average_recent_score: 19.72  best: 54  recent worst: 2  epsilon: 0.03  average_recent_loss: 2.26
+game: 1200  average_recent_score: 24.20  best: 54  recent worst: 8  epsilon: 0.03  average_recent_loss: 2.22
+game: 1250  average_recent_score: 20.58  best: 57  recent worst: 0  epsilon: 0.02  average_recent_loss: 2.22
+game: 1300  average_recent_score: 23.66  best: 57  recent worst: 1  epsilon: 0.02  average_recent_loss: 2.21
+game: 1350  average_recent_score: 29.44  best: 60  recent worst: 2  epsilon: 0.02  average_recent_loss: 2.18
+game: 1400  average_recent_score: 28.68  best: 60  recent worst: 6  epsilon: 0.01  average_recent_loss: 2.16
+game: 1450  average_recent_score: 30.28  best: 70  recent worst: 3  epsilon: 0.01  average_recent_loss: 2.15
+game: 1500  average_recent_score: 31.02  best: 71  recent worst: 9  epsilon: 0.01  average_recent_loss: 2.17
+game: 1550  average_recent_score: 33.40  best: 71  recent worst: 8  epsilon: 0.01  average_recent_loss: 2.17
+game: 1600  average_recent_score: 28.40  best: 71  recent worst: 3  epsilon: 0.01  average_recent_loss: 2.19
+game: 1650  average_recent_score: 32.34  best: 71  recent worst: 9  epsilon: 0.01  average_recent_loss: 2.23
+game: 1700  average_recent_score: 29.90  best: 71  recent worst: 5  epsilon: 0.01  average_recent_loss: 2.22
+game: 1750  average_recent_score: 35.18  best: 71  recent worst: 7  epsilon: 0.01  average_recent_loss: 2.21
+game: 1800  average_recent_score: 26.72  best: 71  recent worst: 6  epsilon: 0.01  average_recent_loss: 2.22
+game: 1850  average_recent_score: 31.40  best: 71  recent worst: 8  epsilon: 0.01  average_recent_loss: 2.26
+game: 1900  average_recent_score: 31.02  best: 71  recent worst: 7  epsilon: 0.01  average_recent_loss: 2.26
+game: 1950  average_recent_score: 29.94  best: 71  recent worst: 5  epsilon: 0.01  average_recent_loss: 2.27
+game: 2000  average_recent_score: 31.14  best: 73  recent worst: 2  epsilon: 0.01  average_recent_loss: 2.27
+
+
+testing results
+games played: 100  avg_score: 34.44  best_score: 63  worst_score: 8
+games played: 100  avg_score: 33.1  best_score: 62  worst_score: 10
+games played: 100  avg_score: 32.69  best_score: 64  worst_score: 9
+
+
+
+
+
+
+# flood fill danger test, lr = 0.0025, epsilon_decay = 0.997, EPISODES = 2000 (v3)
+
+game: 50  average_recent_score: 0.16  best: 2  recent_worst: 0  epsilon: 0.86  average_recent_loss: 0.28
+game: 100  average_recent_score: 0.56  best: 3  recent_worst: 0  epsilon: 0.74  average_recent_loss: 0.31
+game: 150  average_recent_score: 1.12  best: 3  recent_worst: 0  epsilon: 0.64  average_recent_loss: 0.48
+game: 200  average_recent_score: 1.74  best: 3  recent_worst: 0  epsilon: 0.55  average_recent_loss: 0.67
+game: 250  average_recent_score: 2.06  best: 5  recent_worst: 0  epsilon: 0.47  average_recent_loss: 0.82
+game: 300  average_recent_score: 2.00  best: 5  recent_worst: 0  epsilon: 0.41  average_recent_loss: 0.98
+game: 350  average_recent_score: 2.52  best: 7  recent_worst: 0  epsilon: 0.35  average_recent_loss: 1.06
+game: 400  average_recent_score: 2.72  best: 10  recent_worst: 0  epsilon: 0.30  average_recent_loss: 1.17
+game: 450  average_recent_score: 3.36  best: 10  recent_worst: 0  epsilon: 0.26  average_recent_loss: 1.25
+game: 500  average_recent_score: 4.00  best: 11  recent_worst: 0  epsilon: 0.22  average_recent_loss: 1.33
+game: 550  average_recent_score: 4.56  best: 15  recent_worst: 1  epsilon: 0.19  average_recent_loss: 1.44
+game: 600  average_recent_score: 4.64  best: 15  recent_worst: 2  epsilon: 0.16  average_recent_loss: 1.51
+game: 650  average_recent_score: 5.16  best: 19  recent_worst: 0  epsilon: 0.14  average_recent_loss: 1.59
+game: 700  average_recent_score: 7.80  best: 21  recent_worst: 1  epsilon: 0.12  average_recent_loss: 1.66
+game: 750  average_recent_score: 7.12  best: 21  recent_worst: 1  epsilon: 0.11  average_recent_loss: 1.77
+game: 800  average_recent_score: 9.52  best: 25  recent_worst: 2  epsilon: 0.09  average_recent_loss: 1.93
+game: 850  average_recent_score: 10.08  best: 25  recent_worst: 1  epsilon: 0.08  average_recent_loss: 2.10
+game: 900  average_recent_score: 10.82  best: 31  recent_worst: 1  epsilon: 0.07  average_recent_loss: 2.23
+game: 950  average_recent_score: 13.34  best: 39  recent_worst: 0  epsilon: 0.06  average_recent_loss: 2.30
+game: 1000  average_recent_score: 13.80  best: 40  recent_worst: 2  epsilon: 0.05  average_recent_loss: 2.34
+game: 1050  average_recent_score: 16.56  best: 40  recent_worst: 4  epsilon: 0.04  average_recent_loss: 2.32
+game: 1100  average_recent_score: 15.40  best: 40  recent_worst: 2  epsilon: 0.04  average_recent_loss: 2.31
+game: 1150  average_recent_score: 17.94  best: 40  recent_worst: 2  epsilon: 0.03  average_recent_loss: 2.31
+game: 1200  average_recent_score: 16.84  best: 41  recent_worst: 0  epsilon: 0.03  average_recent_loss: 2.30
+game: 1250  average_recent_score: 17.60  best: 41  recent_worst: 0  epsilon: 0.02  average_recent_loss: 2.30
+game: 1300  average_recent_score: 20.34  best: 43  recent_worst: 1  epsilon: 0.02  average_recent_loss: 2.34
+game: 1350  average_recent_score: 22.00  best: 46  recent_worst: 3  epsilon: 0.02  average_recent_loss: 2.37
+game: 1400  average_recent_score: 21.36  best: 47  recent_worst: 3  epsilon: 0.01  average_recent_loss: 2.33
+game: 1450  average_recent_score: 19.74  best: 47  recent_worst: 3  epsilon: 0.01  average_recent_loss: 2.32
+game: 1500  average_recent_score: 22.46  best: 49  recent_worst: 6  epsilon: 0.01  average_recent_loss: 2.28
+game: 1550  average_recent_score: 23.76  best: 49  recent_worst: 6  epsilon: 0.01  average_recent_loss: 2.31
+game: 1600  average_recent_score: 22.56  best: 49  recent_worst: 0  epsilon: 0.01  average_recent_loss: 2.34
+game: 1650  average_recent_score: 25.76  best: 49  recent_worst: 2  epsilon: 0.01  average_recent_loss: 2.39
+game: 1700  average_recent_score: 23.72  best: 49  recent_worst: 5  epsilon: 0.01  average_recent_loss: 2.40
+game: 1750  average_recent_score: 23.22  best: 49  recent_worst: 3  epsilon: 0.01  average_recent_loss: 2.38
+game: 1800  average_recent_score: 22.00  best: 49  recent_worst: 6  epsilon: 0.01  average_recent_loss: 2.36
+game: 1850  average_recent_score: 25.12  best: 49  recent_worst: 0  epsilon: 0.01  average_recent_loss: 2.32
+game: 1900  average_recent_score: 23.80  best: 51  recent_worst: 1  epsilon: 0.01  average_recent_loss: 2.31
+game: 1950  average_recent_score: 27.40  best: 58  recent_worst: 7  epsilon: 0.01  average_recent_loss: 2.31
+game: 2000  average_recent_score: 24.20  best: 58  recent_worst: 2  epsilon: 0.01  average_recent_loss: 2.33
+
+testing results
+games played: 100  avg_score: 27.29  best_score: 58  worst_score: 11
+games played: 100  avg_score: 26.35  best_score: 56  worst_score: 9
+games played: 100  avg_score: 26.13  best_score: 60  worst_score: 8
