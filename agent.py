@@ -16,7 +16,7 @@ class Agent:
         self.gamma = 0.9
         self.epsilon = 1.0
         self.epsilon_min = 0.01
-        self.epsilon_decay = 0.9977
+        self.epsilon_decay = 0.9982
 
     def choose_action(self, state):
         if random.random() < self.epsilon:

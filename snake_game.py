@@ -51,7 +51,7 @@ while running:
         snake.insert(0, new_head)
         alive = isAlive(new_head, snake, ROWS, COLS)
         if(new_head == food):
-            score += 10
+            score += 1
             print(score)
             food = get_food(ROWS, COLS, snake)
         else:
@@ -67,6 +67,6 @@ while running:
         screen.blit(font.render(text, True, (0,0,0)), (10,10))
     pygame.display.flip()
 
-    clock.tick(15)
+    clock.tick(20)
 
 pygame.quit()
