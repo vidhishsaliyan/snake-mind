@@ -10,13 +10,13 @@ from model import QNetwork
 class Agent:
     def __init__(self):
         self.model = QNetwork()
-        self.optimizer = torch.optim.Adam(self.model.parameters(), lr = 0.0025)
+        self.optimizer = torch.optim.Adam(self.model.parameters(), lr = 0.001)
         self.loss_fn = nn.MSELoss()
         self.memory = deque(maxlen=100_000)
         self.gamma = 0.9
         self.epsilon = 1.0
         self.epsilon_min = 0.01
-        self.epsilon_decay = 0.997
+        self.epsilon_decay = 0.9977
 
     def choose_action(self, state):
         if random.random() < self.epsilon:

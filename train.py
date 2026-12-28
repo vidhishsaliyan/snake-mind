@@ -3,7 +3,7 @@ from agent import Agent
 from snake_game_for_agent import SnakeEnv
 import math
 
-EPISODES = 2000
+EPISODES = 2500
 game = SnakeEnv()
 agent = Agent()
 scores = []
@@ -47,7 +47,7 @@ except KeyboardInterrupt:
     print(f"Training stopped early during game {episode}")
     log_file.close()
 
-torch.save(agent.model.state_dict(), "snake_model_v1.pth")
+torch.save(agent.model.state_dict(), "snake_model_v5_2.pth")
 log_file.close()
 
 

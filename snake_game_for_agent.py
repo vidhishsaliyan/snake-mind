@@ -1,3 +1,5 @@
+from turtle import heading
+
 from utilities import isAlive, get_food, draw_snake, color_cell, flood_fill
 import pygame
 
@@ -49,17 +51,23 @@ class SnakeEnv:
 
 
     def get_state(self):
+
         i = CLOCKWISE.index(self.direction)
         danger = []
         head = self.snake[0]
         for turn in [0,1,-1]:
+            count = 0
             dr, dc = CLOCKWISE[(i+turn)%4]
             temp_head = (head[0]+dr, head[1]+dc)
-            danger.append(not isAlive(temp_head, [temp_head]+self.snake[:-1], ROWS, COLS))
+            while (0<=temp_head[0]<ROWS and 0<=temp_head[1]<COLS) and temp_head not in self.snake[:-1]:
+                count+=1
+                temp_head = (temp_head[0]+dr, temp_head[1]+dc)
+            danger_one_direction = 1/(count+1)
+
+            # danger.append(not isAlive(temp_head, [temp_head]+self.snake[:-1], ROWS, COLS))
             # reachable = flood_fill(temp_head, self.snake[:-1], ROWS, COLS)
             # danger_one_direction = reachable/(ROWS*COLS - len(self.snake) + 1)
-            # danger.append(danger_one_direction)
-
+            danger.append(danger_one_direction)
 
         heading = [self.direction == d for d in [UP, DOWN, LEFT, RIGHT]]
 
