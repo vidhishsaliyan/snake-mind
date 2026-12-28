@@ -10,6 +10,8 @@ from model import QNetwork
 class Agent:
     def __init__(self):
         self.model = QNetwork()
+        self.target_model = QNetwork()  #target network
+        self.target_model.load_state_dict(self.model.state_dict()) #initializing the target network with the same weights
         self.optimizer = torch.optim.Adam(self.model.parameters(), lr = 0.001)
         self.loss_fn = nn.MSELoss()
         self.memory = deque(maxlen=100_000)
@@ -17,6 +19,8 @@ class Agent:
         self.epsilon = 1.0
         self.epsilon_min = 0.01
         self.epsilon_decay = 0.9982
+        self.training_steps = 0
+        self.target_update_frequency = 500
 
     def choose_action(self, state):
         if random.random() < self.epsilon:
@@ -46,12 +50,16 @@ class Agent:
         q_taken = all_q[torch.arange(len(actions)), actions]
 
         with torch.no_grad():
-            next_q = self.model(next_states).max(dim=1).values
+            next_q = self.target_model(next_states).max(dim=1).values
             targets = rewards + self.gamma * next_q * (1 - dones)
 
         loss = self.loss_fn(q_taken, targets)
         self.optimizer.zero_grad()
         loss.backward()
         self.optimizer.step()
+
+        self.training_steps += 1
+        if self.training_steps % self.target_update_frequency == 0:
+            self.target_model.load_state_dict(self.model.state_dict())
 
         return loss.item()

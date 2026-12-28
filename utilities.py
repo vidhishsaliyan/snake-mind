@@ -13,7 +13,7 @@ def draw_snake(screen, snake, cell_size=15):
     color_cell(screen, (head_x, head_y), (255,0,0), cell_size=cell_size)
     for i in range (1, len(snake)):
         x,y = snake[i]
-        color_cell(screen, (x,y), (0,255,0))
+        color_cell(screen, (x,y), (0,255,0), cell_size=cell_size)
     
 def get_food(rows, cols, snake):
     free = [(i,j) for i in range(rows) for j in range(cols) if (i,j) not in snake]

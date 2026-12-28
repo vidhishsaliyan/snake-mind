@@ -6,7 +6,7 @@ import pygame
 
 agent = Agent()
 agent.epsilon = 0.0 #so that all choose_action comes from the network and not random
-agent.model.load_state_dict(torch.load('snake_model_v5_3.pth', weights_only=True))
+agent.model.load_state_dict(torch.load('snake_model_v5_target_network_2.pth', weights_only=True))
 game = SnakeEnv()
 pygame.init()
 screen = pygame.display.set_mode((DISPLAY_X, DISPLAY_Y))

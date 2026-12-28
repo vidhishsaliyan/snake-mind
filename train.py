@@ -47,7 +47,7 @@ except KeyboardInterrupt:
     print(f"Training stopped early during game {episode}")
     log_file.close()
 
-torch.save(agent.model.state_dict(), "snake_model_v5_3.pth")
+torch.save(agent.model.state_dict(), "snake_model_v5_target_network_2.pth")
 log_file.close()
 
 

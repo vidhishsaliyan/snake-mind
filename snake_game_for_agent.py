@@ -1,5 +1,3 @@
-from turtle import heading
-
 from utilities import isAlive, get_food, draw_snake, color_cell, flood_fill
 import pygame
 
