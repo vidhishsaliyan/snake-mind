@@ -4,7 +4,7 @@ from agent import Agent
 
 agent = Agent()
 agent.epsilon = 0.0 #so that all choose_action comes from the network and not random
-agent.model.load_state_dict(torch.load('snake_model_v5.pth', weights_only=True))
+agent.model.load_state_dict(torch.load('snake_model_v5_2.pth', weights_only=True))
 game = SnakeEnv()
 score = 0
 episodes = 100
